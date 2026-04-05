@@ -1,0 +1,5 @@
+{
+  "chrome_debugger_port": 9222,
+  "chrome_executable_path": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+  "chrome_profile_path": "./chrome_profile"
+}
