@@ -11,6 +11,7 @@ wheels/
 
 # Config
 config.json
+settings.json
 
 # Playwright
 chrome_profile/
